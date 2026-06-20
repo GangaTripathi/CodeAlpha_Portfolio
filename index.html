@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ganga Tripathi — Frontend Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <span class="logo">YN<span class="dot">.</span></span>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">&#9776;</button>
+  </nav>
+ 
+  <header class="hero">
+    <div class="terminal">
+      <div class="terminal-bar">
+        <span class="dot-red"></span><span class="dot-yellow"></span><span class="dot-green"></span>
+        <span class="terminal-title">whoami.sh</span>
+      </div>
+      <div class="terminal-body">
+        <p><span class="prompt">$</span> whoami</p>
+        <p class="typed-line" id="typedName"></p>
+        <p><span class="prompt">$</span> role --current</p>
+        <p class="typed-line" id="typedRole"></p>
+        <p><span class="prompt">$</span> <span class="cursor">_</span></p>
+      </div>
+    </div>
+    <div class="hero-text">
+      <h1>Hi, I'm Ganga Tripathi</h1>
+      <p>A frontend developer who likes building clean, usable interfaces — currently interning at CodeAlpha.</p>
+      <a href="#projects" class="btn-primary">View My Work</a>
+    </div>
+  </header>
+
+  <!-- ABOUT -->
+  <section id="about" class="section fade-in">
+    <h2><span class="section-number">01.</span> About Me</h2>
+    <div class="about-content">
+      <p>
+        I'm a student developer learning the practical side of frontend work — HTML, CSS, and
+        JavaScript — through hands-on projects rather than just theory. I enjoy turning a blank
+        page into something people can actually click around and use.
+      </p>
+      <p>
+        Right now I'm completing a frontend development internship with CodeAlpha, where I've
+        been building small interactive projects like this one. I'm comfortable with responsive
+        layouts, DOM manipulation, and writing JavaScript that doesn't just work — but is also
+        readable when I come back to it a week later.
+      </p>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section fade-in">
+    <h2><span class="section-number">02.</span> Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-card">
+        <h3>HTML</h3>
+        <p>Semantic, accessible markup as the foundation of every page.</p>
+      </div>
+      <div class="skill-card">
+        <h3>CSS</h3>
+        <p>Flexbox, Grid, responsive design, and animations.</p>
+      </div>
+      <div class="skill-card">
+        <h3>JavaScript</h3>
+        <p>DOM manipulation, events, and building interactive UI logic.</p>
+      </div>
+      <div class="skill-card">
+        <h3>Git & GitHub</h3>
+        <p>Version control and managing project repositories.</p>
+      </div>
+      <div class="skill-card">
+        <h3>Responsive Design</h3>
+        <p>Building layouts that hold up across screen sizes.</p>
+      </div>
+      <div class="skill-card">
+        <h3>Debugging</h3>
+        <p>Reading errors, using devtools, and not panicking.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section fade-in">
+    <h2><span class="section-number">03.</span> Projects</h2>
+    <div class="projects-grid">
+      <div class="project-card">
+        <div class="project-thumb">🖼️</div>
+        <h3>Image Gallery</h3>
+        <p>A responsive gallery with category filters, hover transitions, and a custom lightbox built with vanilla JS.</p>
+        <div class="project-links">
+          <a href="#">GitHub</a>
+          <a href="#">Live Demo</a>
+        </div>
+      </div>
+      <div class="project-card">
+        <div class="project-thumb">🧮</div>
+        <h3>Calculator</h3>
+        <p>A working calculator with full arithmetic operations, keyboard support, and real-time display.</p>
+        <div class="project-links">
+          <a href="#">GitHub</a>
+          <a href="#">Live Demo</a>
+        </div>
+      </div>
+      <div class="project-card">
+        <div class="project-thumb">💼</div>
+        <h3>This Portfolio</h3>
+        <p>The site you're looking at right now — built from scratch with HTML, CSS, and a bit of JS for the animations.</p>
+        <div class="project-links">
+          <a href="#">GitHub</a>
+          <a href="#">Live Demo</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section fade-in">
+    <h2><span class="section-number">04.</span> Get In Touch</h2>
+    <p class="contact-intro">Have a project in mind, or just want to say hi? My inbox is open.</p>
+    <div class="contact-links">
+      <a href="mailto:your.email@example.com">your.email@example.com</a>
+      <a href="#">LinkedIn</a>
+      <a href="#">GitHub</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>Built by Your Name · CodeAlpha Frontend Internship</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
